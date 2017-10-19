@@ -5,3 +5,4 @@
 
 # vi temporary files
 *.swp
+*.log
