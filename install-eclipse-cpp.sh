@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # If Eclipse CPP has not been installed
-if [ -d "$HOME/eclipse-cpp" ]; then
+if [ -d "$HOME/software/eclipse-cpp" ]; then
 
   echo "Eclipse CPP already installed"
 
@@ -27,4 +27,9 @@ else
   # Rename eclipse folder to eclipse-cpp
   mv $HOME/software/eclipse $HOME/software/eclipse-cpp
 
+fi
+
+# Add script to run eclipse to the $HOME/bin
+if [ ! -f $HOME/bin/eclipse-cpp.sh ]; then
+  cp $HOME/ubuntu-env-installers/bin/eclipse-cpp.sh $HOME/bin/eclipse-cpp.sh
 fi

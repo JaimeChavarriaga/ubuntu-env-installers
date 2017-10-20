@@ -1,9 +1,9 @@
 #!/bin/bash
 
 # If Eclipse JDT has been not installed
-if [ -d "$HOME/eclipse-cpp" ]; then
+if [ -d "$HOME/software/eclipse-java" ]; then
 
-  echo "Eclipse CPP already installed"
+  echo "Eclipse JDT already installed"
 
 else
 
@@ -27,4 +27,9 @@ else
   # Rename eclipse folder to eclipse-java
   mv $HOME/software/eclipse $HOME/software/eclipse-java
 
+fi
+
+# Add script to run eclipse to the $HOME/bin
+if [ ! -f $HOME/bin/eclipse-java.sh ]; then
+  cp $HOME/ubuntu-env-installers/bin/eclipse-java.sh $HOME/bin/eclipse-java.sh
 fi
