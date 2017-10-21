@@ -6,7 +6,7 @@ if [ ! -d "$HOME/software/eclipse-java" ]; then
 fi
 
 # Is it running in an external X windows
-if [ "$DISPLAY" != ":0" ]; then
+if [ "$DISPLAY" != ":0" ] && [ "$DISPLAY" != ":1" ]; then
 
   echo "Running Eclipse not in console"
 
@@ -18,6 +18,8 @@ if [ "$DISPLAY" != ":0" ]; then
     echo "xfc4 is running"
   fi
 
+else
+  echo "Running in console"
 fi
 
 # Run Eclipse
