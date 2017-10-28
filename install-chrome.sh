@@ -17,5 +17,5 @@ if [ ! -f $HOME/installers/google-chrome-stable_current_amd64.deb ]; then
 fi
 
 # install using the installer
-sudo dpkg -i --force-depends google-chrome-stable_current_amd64.deb
+sudo dpkg -i --force-depends $HOME/installers/google-chrome-stable_current_amd64.deb
 sudo apt-get install -y -f
