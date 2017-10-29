@@ -32,4 +32,5 @@ fi
 # Add script to run eclipse to the $HOME/bin
 if [ ! -f $HOME/bin/eclipse-cpp.sh ]; then
   cp $HOME/ubuntu-env-installers/bin/eclipse-cpp.sh $HOME/bin/eclipse-cpp.sh
+  cp $HOME/ubuntu-env-installers/bin/eclipse.sh $HOME/bin/eclipse.sh
 fi
