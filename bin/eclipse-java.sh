@@ -22,5 +22,9 @@ else
   echo "Running in console"
 fi
 
+if [ ! -d "$HOME/logs" ]; then
+  mkdir $HOME/logs
+fi
+
 # Run Eclipse
 $HOME/software/eclipse-java/eclipse &> $HOME/logs/eclipse-java.log  &
