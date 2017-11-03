@@ -5,6 +5,10 @@ if [ ! -d "$HOME/software/eclipse-java" ]; then
   $HOME/ubuntu-env-installers/install-eclipse-java.sh
 fi
 
+if [ ! -d "$HOME/logs" ]; then
+  mkdir $HOME/logs
+fi
+
 # Is it running in an external X windows
 if [ "$DISPLAY" != ":0" ] && [ "$DISPLAY" != ":1" ]; then
 
@@ -20,10 +24,6 @@ if [ "$DISPLAY" != ":0" ] && [ "$DISPLAY" != ":1" ]; then
 
 else
   echo "Running in console"
-fi
-
-if [ ! -d "$HOME/logs" ]; then
-  mkdir $HOME/logs
 fi
 
 # Run Eclipse
