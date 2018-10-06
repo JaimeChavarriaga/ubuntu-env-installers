@@ -6,7 +6,7 @@ if [ ! -d "$HOME/installers" ]; then
 fi
 
 # install MS repostory if it is not installed
-# if [ ! -f /etc/apt/sources.list.d/vscode.list ]; then
+if [ ! -f /etc/apt/sources.list.d/vscode.list ]; then
 
   # download and install microsoft keys 
   sudo apt-get install -y -f curl
@@ -21,7 +21,7 @@ fi
   sudo apt-get install -y -f apt-transport-https
   sudo apt-get update
 
-# fi
+fi
 
 # install using the installer
 sudo apt-get install -y -f code 
