@@ -13,8 +13,8 @@ else
   fi
 
   # Download eclipse if it has been not downloaded
-  if [ ! -f $HOME/installers/eclipse-java-oxygen-1a-linux-gtk-x86_64.tar.gz ]; then
-    wget http://ftp.osuosl.org/pub/eclipse/technology/epp/downloads/release/oxygen/1a/eclipse-java-oxygen-1a-linux-gtk-x86_64.tar.gz -O $HOME/installers/eclipse-java-oxygen-1a-linux-gtk-x86_64.tar.gz
+  if [ ! -f $HOME/installers/eclipse-java-2018-09-linux-gtk-x86_64.tar.gz ]; then
+    wget http://ftp.osuosl.org/pub/eclipse/technology/epp/downloads/release/2018-09/R/eclipse-java-2018-09-linux-gtk-x86_64.tar.gz -O $HOME/installers/eclipse-java-2018-09-linux-gtk-x86_64.tar.gz
   fi
 
   # Install eclipse
@@ -22,7 +22,7 @@ else
     mkdir $HOME/software
   fi
   cd $HOME/software
-  tar xvfz $HOME/installers/eclipse-java-oxygen-1a-linux-gtk-x86_64.tar.gz
+  tar xvfz $HOME/installers/eclipse-java-2018-09-linux-gtk-x86_64.tar.gz
 
   # Rename eclipse folder to eclipse-java
   mv $HOME/software/eclipse $HOME/software/eclipse-java
