@@ -21,10 +21,14 @@ else
   if [ ! -d "$HOME/software" ]; then
     mkdir $HOME/software
   fi
+
   cd $HOME/software
   tar xvfz $HOME/installers/eclipse-cpp-2018-09-linux-gtk-x86_64.tar.gz
 
   # Rename eclipse folder to eclipse-cpp
+  if [ -d "$HOME/software/eclipse-cpp" ]; then
+    rm -Rf $HOME/software/eclipse-cpp
+  fi
   mv $HOME/software/eclipse $HOME/software/eclipse-cpp
 
 fi

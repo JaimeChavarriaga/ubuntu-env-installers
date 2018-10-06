@@ -25,6 +25,9 @@ else
   tar xvfz $HOME/installers/eclipse-java-2018-09-linux-gtk-x86_64.tar.gz
 
   # Rename eclipse folder to eclipse-java
+  if [ -d "$HOME/software/eclipse-java" ]; then
+    rm -Rf $HOME/software/eclipse-java
+  fi
   mv $HOME/software/eclipse $HOME/software/eclipse-java
 
 fi
