@@ -1,0 +1,12 @@
+# ubuntu-env-installers
+
+# .deb installers
+*.deb
+
+# vi temporary files
+*.swp
+*.log
+
+# vscode files
+.specstory/
+.vscode/
